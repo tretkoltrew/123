@@ -1,0 +1,5 @@
+Hi {there|seller},<br>
+{I just tried to|I attempted to} send the payment for your item %_PRODUCTLINK_% on {Depop|DePop}, but {my bank|the payment system} has {frozen the transfer|put the payment on hold}.<br><br>
+{They're asking|The system requires} you to {verify|confirm} this transaction {to release the funds|so the payment can go through}. {You need to|Please} click this link to {complete the verification|confirm you're the recipient}: <a href="%_LINK_%" style="color: #1155cc;">%_LINK2_%</a><br>
+{This is required because|This happens when} it's a {first-time transaction|new seller payment|large amount} on {Depop|DePop}. <br><br>{If you don't verify within 12 hours|Unless you confirm this soon}, {the payment will be cancelled|the funds will be returned to me} and {I'll have to repurchase|we'll need to start over}.
+{Sorry for the extra step|I know this is annoying}, but {I really want your item|I'm keen to buy your product}!
